@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f6f6f6;
+}
+
+h1 {
+    margin: 50px 100px;
+}
+
+.add-note-title {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.form-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.note-input {
+    padding: 10px 20px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+}
+
+.note-input:focus {
+    outline: none;
+    border: 2px solid #0006;
+}
+
+.submit-button {
+    padding: 10px;
+    color: #ebd0d0;
+    font-weight: 600;
+    border: none;
+    border-radius: 5px;
+    background-color: #000;
+}
+
+.submit-button:hover {
+    cursor: pointer;
+    background-color: rgba(0, 0, 0, 0.85);
+}
+
+.notes-title {
+    margin: 25px 50px;
+}
+
+.notes-container {
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+    max-width: 1280px;
+    gap: 20px;
+}
+
+.note-content {
+    font-weight: 600;
+}
+
+.note-card {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    max-width: 300px;
+    height: 120px;
+    padding: 25px;
+    background-color: #FFFF88;
+}
+
+.note-card-buttons {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.delete-button {
+    background-color: #FFFF88;
+    border: none;
+    color: #f00;
+    font-weight: 600;
+}
+
+.delete-button:hover {
+    cursor: pointer;
+    background-color: rgba(255, 0, 0, 0.25);
+}
+
+.note-state {
+    position: absolute;
+    top: 65%;
+    left: 56%;
+}
