@@ -1,3 +1,3 @@
-# React Gif App
+# React Gif Expert App
 
-Esto es una pequeña App hecha desde el curso del profesor Fernando en Devtalles
+Aplicación de Gifs hecha con React
