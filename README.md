@@ -1,3 +1,3 @@
-# React Gif Expert App
+# React To-do list
 
-Aplicación de Gifs hecha con React
+Aplicación de lista de notas hecha con React
